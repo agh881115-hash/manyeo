@@ -27,7 +27,7 @@
 <meta property="og:image:height" content="1200">
 <meta property="og:image:alt" content="마녀눈썹 토탈 뷰티샵 로고">
 <link rel="canonical" href="https://agh881115-hash.github.io/manyeo/">
-<!-- 4) 웹폰트 — 피클 앱 밖(일반 브라우저)에서는 앱이 글꼴을 공급해 주지 않으므로
+<!-- 4) 웹폰트 — 일반 브라우저에서는 앱이 글꼴을 공급해 주지 않으므로
      디자인 원본 서체 중 제목·라틴 서체(Hahmlet · Bodoni Moda)를 공개 CDN(Google Fonts)에서 불러옵니다.
      본문 Pretendard 는 문서 전체가 부르면 400KB·30통 넘게 받아야 해서 뺐고, 기기 기본 한글 고딕
      (Apple SD Gothic Neo · Noto Sans KR 등)으로 대체됩니다. 굳이 쓰고 싶으면 아래 한 줄을 되살리세요.
@@ -2408,9 +2408,9 @@ a { color: inherit; }
       </header>
 
       <div class="tabs" role="tablist" aria-label="시술별 갤러리">
-        <button class="tab" type="button" role="tab" id="tab-lash" aria-controls="gallery" aria-selected="true" data-cat="lash">속눈썹 <span>9</span></button>
-        <button class="tab" type="button" role="tab" id="tab-nail" aria-controls="gallery" aria-selected="false" data-cat="nail">네일 <span>6</span></button>
-        <button class="tab" type="button" role="tab" id="tab-pedi" aria-controls="gallery" aria-selected="false" data-cat="pedi">패디 <span>6</span></button>
+        <button class="tab" type="button" role="tab" id="tab-lash" aria-controls="gallery" aria-selected="true" data-cat="lash">속눈썹 <span>18</span></button>
+        <button class="tab" type="button" role="tab" id="tab-nail" aria-controls="gallery" aria-selected="false" data-cat="nail">네일 <span>15</span></button>
+        <button class="tab" type="button" role="tab" id="tab-pedi" aria-controls="gallery" aria-selected="false" data-cat="pedi">패디 <span>15</span></button>
       </div>
 
       <div class="gallery" id="gallery" role="tabpanel" aria-labelledby="tab-lash"></div>
@@ -2705,20 +2705,49 @@ a { color: inherit; }
     { cat: 'lash', src: 'images/lash_42.jpg', cap: '인형 속눈썹펌 (+코팅) · 비포·애프터', sub: 'Eyelash' },
     { cat: 'lash', src: 'images/lash_under.jpg', cap: '벨벳 언더래쉬 · C컬 0.20 11mm · 언더 6mm', sub: 'Eyelash' },
     { cat: 'lash', src: 'images/lash_smoking.jpg', cap: '스모킹래쉬 · 5D~6D C컬 10·12mm', sub: 'Eyelash' },
+    /* ── 2026-12-31 추가: 《마녀눈썹 속눈썹 룩북 VOL. 01》 수록 컷 (원본 그대로) ── */
+    { cat: 'lash', src: 'images/lash_25.jpg', cap: '플라워래쉬 · C컬 12mm · 인형 눈매', sub: 'Eyelash' },
+    { cat: 'lash', src: 'images/lash_49.jpg', cap: '플라워래쉬 · C컬 11mm + 언더래쉬 6·7mm', sub: 'Eyelash' },
+    { cat: 'lash', src: 'images/lash_51.jpg', cap: '플라워래쉬 · C컬 10mm · 2단 측면', sub: 'Eyelash' },
+    { cat: 'lash', src: 'images/lash_17.jpg', cap: '실크볼륨 언더래쉬 · C컬 0.15 11·12mm · 언더 6mm', sub: 'Eyelash' },
+    { cat: 'lash', src: 'images/lash_10.jpg', cap: '벨벳 · JC컬 0.15 11·12mm', sub: 'Eyelash' },
+    { cat: 'lash', src: 'images/lash_26.jpg', cap: '크라운래쉬 · JC컬 단일두께 11mm', sub: 'Eyelash' },
+    { cat: 'lash', src: 'images/lash_24.jpg', cap: '컬러래쉬 · 다크브라운 C컬 0.15 10·11mm', sub: 'Eyelash' },
+    { cat: 'lash', src: 'images/lash_41.jpg', cap: '벨벳 · JC컬 0.15 10·11·12mm · 비포·애프터', sub: 'Eyelash' },
+    { cat: 'lash', src: 'images/lash_15.jpg', cap: '속눈썹펌 · 클로즈업', sub: 'Eyelash' },
     { cat: 'nail', src: 'images/nail_12.jpg', cap: '아이보리 골드 체크 · 크리스털', sub: 'Nail' },
     { cat: 'nail', src: 'images/nail_green.jpg', cap: '딥그린 트위드 · 진주 포인트', sub: 'Nail' },
     { cat: 'nail', src: 'images/nail_noir.jpg', cap: '블랙 골드 트위드 · 물방울 파츠', sub: 'Nail' },
     { cat: 'nail', src: 'images/nail_30.jpg', cap: '루비 버건디 캣아이 · 클로버 브로치', sub: 'Nail' },
     { cat: 'nail', src: 'images/nail_moon.jpg', cap: '화이트 글리터 프렌치 · 골드 문', sub: 'Nail' },
     { cat: 'nail', src: 'images/nail_07.jpg', cap: '블러시 프렌치 · 메종 레터링', sub: 'Nail' },
+    /* ── 2026-12-31 추가: 네일 룩북 수록 컷 (원본 그대로) ── */
+    { cat: 'nail', src: 'images/nail_tiara.jpg', cap: '골드 티아라 · 크리스탈 쥬얼', sub: 'Nail' },
+    { cat: 'nail', src: 'images/nail_bouquet.jpg', cap: '스월 크리스탈 · 펄 부케', sub: 'Nail' },
+    { cat: 'nail', src: 'images/nail_lilac.jpg', cap: '라일락 오로라 · 스타더스트', sub: 'Nail' },
+    { cat: 'nail', src: 'images/nail_champagne.jpg', cap: '샴페인 골드 풀글리터 · 크림 플라워', sub: 'Nail' },
+    { cat: 'nail', src: 'images/nail_gold.jpg', cap: '골드 미러파우더 · 글리터 파츠', sub: 'Nail' },
+    { cat: 'nail', src: 'images/nail_rose.jpg', cap: '로즈 풀스톤 · 샴페인 페이드', sub: 'Nail' },
+    { cat: 'nail', src: 'images/nail_burgundy.jpg', cap: '딥 버건디 · 실버 리본', sub: 'Nail' },
+    { cat: 'nail', src: 'images/nail_navy.jpg', cap: '딥 네이비 캣아이 · 오벌 브로치', sub: 'Nail' },
+    { cat: 'nail', src: 'images/nail_teardrop.jpg', cap: '아이보리 블루 · 티어드롭', sub: 'Nail' },
     { cat: 'pedi', src: 'images/pedi_13.jpg', cap: '아이보리 & 샴페인 골드', sub: 'Pedi' },
     { cat: 'pedi', src: 'images/pedi_wine.jpg', cap: 'Vin Rouge · 와인 버건디 & 골드', sub: 'Pedi' },
     { cat: 'pedi', src: 'images/pedi_royal.jpg', cap: 'Royal Quilt · 로열블루 퀼팅 & 진주', sub: 'Pedi' },
     { cat: 'pedi', src: 'images/pedi_21.jpg', cap: 'Blush Crystal · 소프트 핑크 & 골드 크리스털', sub: 'Pedi' },
     { cat: 'pedi', src: 'images/pedi_noir.jpg', cap: 'Noir Aurum · 블랙 & 골드 오로라', sub: 'Pedi' },
-    { cat: 'pedi', src: 'images/pedi_lilas.jpg', cap: 'Silver Lilas · 실버 글리터 & 라일락', sub: 'Pedi' }
+    { cat: 'pedi', src: 'images/pedi_lilas.jpg', cap: 'Silver Lilas · 실버 글리터 & 라일락', sub: 'Pedi' },
+    /* ── 2026-12-31 추가: 패디 룩북 수록 컷 (원본 그대로) ── */
+    { cat: 'pedi', src: 'images/pedi_04.jpg', cap: '펄 화이트 & 크리스탈', sub: 'Pedi' },
+    { cat: 'pedi', src: 'images/pedi_11.jpg', cap: '펄 화이트 & 크리스털 샤워', sub: 'Pedi' },
+    { cat: 'pedi', src: 'images/pedi_19.jpg', cap: '밀크 화이트 & 핑크 글리터 스터드 샌들', sub: 'Pedi' },
+    { cat: 'pedi', src: 'images/pedi_09.jpg', cap: '로즈 펄 & 글로시 누드', sub: 'Pedi' },
+    { cat: 'pedi', src: 'images/pedi_14.jpg', cap: '네이비 체커 & 실버 글리터', sub: 'Pedi' },
+    { cat: 'pedi', src: 'images/pedi_02.jpg', cap: '실버 미러 & 글리터', sub: 'Pedi' },
+    { cat: 'pedi', src: 'images/pedi_34.jpg', cap: '로즈 핑크 미러 크롬', sub: 'Pedi' },
+    { cat: 'pedi', src: 'images/pedi_15.jpg', cap: '모카 브라운 & 진주 파츠', sub: 'Pedi' },
+    { cat: 'pedi', src: 'images/pedi_37.jpg', cap: '코발트 블루 & 화이트 엠보 플라워', sub: 'Pedi' }
   ];
-
   var gallery = document.getElementById('gallery');
   var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
   var activeCat = 'lash';
