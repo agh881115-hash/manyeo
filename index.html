@@ -1,6 +1,16 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
+<!-- Google tag (gtag.js) — GA4 방문자 통계 (마녀눈썹 홈페이지 · G-VKHYJ6GC4J) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-VKHYJ6GC4J"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-VKHYJ6GC4J');
+</script>
+<!-- /GA4 -->
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
@@ -3121,6 +3131,40 @@ a { color: inherit; }
       copySmsNote.style.display = 'block';
     });
   }
+})();
+</script>
+
+<!-- GA4 전환 클릭 이벤트: 네이버 예약 · 전화 · 카카오톡 · 인스타그램 · 블로그 · 책 구매 -->
+<script>
+(function () {
+  function sendGa(name, params) {
+    if (typeof window.gtag === 'function') { window.gtag('event', name, params); }
+  }
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a) return;
+    var href = a.getAttribute('href') || '';
+    var label = (a.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 80);
+    var name = '';
+    if (href.indexOf('m.place.naver.com') !== -1 && href.indexOf('/booking') !== -1) name = 'booking_click';
+    else if (href.indexOf('tel:') === 0) name = 'phone_click';
+    else if (href.indexOf('pf.kakao.com') !== -1) name = 'kakao_click';
+    else if (href.indexOf('instagram.com') !== -1) name = 'instagram_click';
+    else if (href.indexOf('blog.naver.com') !== -1) name = 'blog_click';
+    else if (href.indexOf('bookk.co.kr') !== -1) name = 'book_click';
+    else if (href.indexOf('kmong.com') !== -1) name = 'kmong_click';
+    else if (href.indexOf('youtube.com') !== -1) name = 'youtube_click';
+    if (!name) return;
+    var domain = '';
+    if (href.indexOf('tel:') === 0) { domain = 'tel'; }
+    else { try { domain = new URL(href, location.href).hostname; } catch (err) { domain = ''; } }
+    sendGa(name, {
+      cta_text: label,
+      link_url: href,
+      link_domain: domain,
+      transport_type: 'beacon'
+    });
+  }, true);
 })();
 </script>
 </body>
