@@ -1012,7 +1012,6 @@ a { color: inherit; }
 @media (prefers-color-scheme: dark) {
   .shot-frame { background: #2A171D; }
 }
-.shot.is-tall .shot-frame { aspect-ratio: 1080 / 1574; }
 .shot-frame img {
   width: 100%;
   height: 100%;
@@ -2787,7 +2786,7 @@ a { color: inherit; }
     { cat: 'lash', src: 'images/lash_wanghong.jpg', cap: '중국왕홍래쉬 · 11·13mm 포인트 연장', sub: 'Eyelash' },
     { cat: 'lash', src: 'images/lash_24.jpg', cap: '컬러래쉬 · 다크브라운 C컬 0.15 10·11mm', sub: 'Eyelash' },
     { cat: 'lash', src: 'images/lash_under.jpg', cap: '벨벳 언더래쉬 · C컬 0.20 11mm · 언더 6mm', sub: 'Eyelash' },
-    { cat: 'lash', src: 'images/lash_silkvol.jpg', cap: '실크볼륨 · C컬 0.15 10·11mm', sub: 'Eyelash', tall: true },
+    { cat: 'lash', src: 'images/lash_silkvol.jpg', cap: '실크볼륨 · C컬 0.15 10·11mm', sub: 'Eyelash' },
     { cat: 'lash', src: 'images/lash_26.jpg', cap: '크라운래쉬 · JC컬 단일두께 11mm', sub: 'Eyelash' },
     { cat: 'lash', src: 'images/lash_09.jpg', cap: '플라워래쉬 · C컬 12mm', sub: 'Eyelash' },
     { cat: 'lash', src: 'images/lash_crown.jpg', cap: '크라운래쉬 · C컬 10mm', sub: 'Eyelash' },
@@ -2850,7 +2849,7 @@ a { color: inherit; }
   }
 
   function shotHtml(item, index, order) {
-    return '<button class="shot' + (item.tall ? ' is-tall' : '') + '" type="button" data-index="' + index + '" style="--i:' + order + '">' +
+    return '<button class="shot" type="button" data-index="' + index + '" style="--i:' + order + '">' +
       '<span class="shot-frame"><img src="' + item.src + '" alt="' + item.cap + ' — 마녀눈썹 시술 사진" loading="lazy"></span>' +
       '<span class="shot-cap">' + item.cap + '<small>' + item.sub + '</small></span>' +
       '</button>';
